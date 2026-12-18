@@ -493,11 +493,39 @@
 
         .hero-tagline {
             max-width: 590px;
-            margin: 0 auto 34px;
+            margin: 0 auto 24px;
             font-size: 0.98rem;
             font-weight: 300;
             color: rgba(247, 242, 232, 0.88);
             letter-spacing: 0.02em;
+        }
+
+        .delivery-notice {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 9px 22px;
+            margin-bottom: 28px;
+            background-color: rgba(107, 29, 42, 0.78);
+            border: 1px solid rgba(212, 175, 106, 0.65);
+            border-radius: 2px;
+            color: var(--color-ivory);
+            font-size: 0.74rem;
+            font-weight: 600;
+            letter-spacing: 0.24em;
+            text-transform: uppercase;
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
+        }
+
+        .delivery-notice-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background-color: var(--color-gold);
+            box-shadow: 0 0 8px rgba(212, 175, 106, 0.85);
+            flex-shrink: 0;
         }
 
         .hero-buttons {
@@ -1521,6 +1549,11 @@
             <h1 class="hero-title" id="hero-title" data-es="Sabor Mexicano con <em>Carácter</em>" data-en="Authentic Mexican <em>Craft</em>" data-html="true">Authentic Mexican <em>Craft</em></h1>
 
             <p class="hero-tagline" data-es="Platillos frescos preparados al momento, tradición culinaria mexicana y un ambiente cálido creado para compartir." data-en="Freshly prepared dishes, traditional Mexican culinary heritage, and a warm, spirited atmosphere made for sharing.">Freshly prepared dishes, traditional Mexican culinary heritage, and a warm, spirited atmosphere made for sharing.</p>
+
+            <div class="delivery-notice" role="status">
+                <span class="delivery-notice-dot" aria-hidden="true"></span>
+                <span data-es="Delivery Disponible" data-en="Delivery Available">Delivery Available</span>
+            </div>
 
             <div class="hero-buttons">
                 <a href="https://www.foodbooking.com/ordering/restaurant/menu?company_uid=d988b16d-7b9a-4e30-9247-cec7d0206518&amp;restaurant_uid=af451b37-f502-45c6-abab-fcc42c5de693"
